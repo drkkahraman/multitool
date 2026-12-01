@@ -11,7 +11,7 @@
 
 ---
 
-## ✨ Key Features (v1.2.4)
+## ✨ Key Features v1.2.4
 
 ### 🎬 1. Native Start.io Ad Integration & Rewarded Unlocks (v1.2.4)
 * **Start.io Engine**: Powered exclusively by Start.io native SDK (`App ID: 206953182`).
